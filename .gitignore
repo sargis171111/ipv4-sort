@@ -1,0 +1,4 @@
+chunk_*.bin
+chunk_*.txt
+.DS_Store
+big_*.txt
